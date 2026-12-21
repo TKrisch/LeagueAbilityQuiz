@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:29:12.846Z",
+  "updatedAt": "2026-12-21T18:05:51.870Z",
   "source": "Leaguepedia Cargo",
   "daysBack": 30,
   "topAmount": 50,
@@ -14,203 +14,203 @@
   "champions": [
     {
       "champion": "Nautilus",
-      "picks": 83
+      "picks": 76
     },
     {
       "champion": "Lulu",
-      "picks": 72
-    },
-    {
-      "champion": "Syndra",
-      "picks": 61
-    },
-    {
-      "champion": "Yunara",
-      "picks": 58
+      "picks": 67
     },
     {
       "champion": "Jarvan IV",
-      "picks": 58
+      "picks": 56
     },
     {
-      "champion": "Viktor",
-      "picks": 57
-    },
-    {
-      "champion": "Vi",
+      "champion": "Syndra",
       "picks": 55
     },
     {
-      "champion": "Corki",
-      "picks": 54
-    },
-    {
-      "champion": "Leona",
+      "champion": "Sion",
       "picks": 53
     },
     {
-      "champion": "Rell",
+      "champion": "Corki",
+      "picks": 53
+    },
+    {
+      "champion": "Viktor",
       "picks": 52
     },
     {
-      "champion": "Ezreal",
-      "picks": 52
-    },
-    {
-      "champion": "Sion",
-      "picks": 52
-    },
-    {
-      "champion": "Orianna",
+      "champion": "Yunara",
       "picks": 50
     },
     {
+      "champion": "Leona",
+      "picks": 50
+    },
+    {
+      "champion": "Vi",
+      "picks": 49
+    },
+    {
       "champion": "Ornn",
-      "picks": 48
+      "picks": 49
     },
     {
-      "champion": "Wukong",
+      "champion": "Rell",
       "picks": 47
     },
     {
-      "champion": "Seraphine",
-      "picks": 47
+      "champion": "Malphite",
+      "picks": 46
     },
     {
       "champion": "Gwen",
-      "picks": 47
+      "picks": 45
     },
     {
-      "champion": "Xayah",
+      "champion": "Ezreal",
       "picks": 45
     },
     {
       "champion": "Sivir",
-      "picks": 45
-    },
-    {
-      "champion": "Malphite",
       "picks": 44
     },
     {
       "champion": "Karma",
-      "picks": 44
-    },
-    {
-      "champion": "K'Sante",
       "picks": 43
-    },
-    {
-      "champion": "Kai'Sa",
-      "picks": 42
     },
     {
       "champion": "Galio",
       "picks": 42
     },
     {
-      "champion": "Ambessa",
+      "champion": "Seraphine",
       "picks": 41
-    },
-    {
-      "champion": "Ahri",
-      "picks": 41
-    },
-    {
-      "champion": "Alistar",
-      "picks": 41
-    },
-    {
-      "champion": "Skarner",
-      "picks": 41
-    },
-    {
-      "champion": "Cassiopeia",
-      "picks": 40
-    },
-    {
-      "champion": "Olaf",
-      "picks": 39
-    },
-    {
-      "champion": "Rakan",
-      "picks": 39
-    },
-    {
-      "champion": "Naafiri",
-      "picks": 39
-    },
-    {
-      "champion": "Sylas",
-      "picks": 38
-    },
-    {
-      "champion": "Xin Zhao",
-      "picks": 37
     },
     {
       "champion": "Tristana",
-      "picks": 37
+      "picks": 41
     },
     {
-      "champion": "Jayce",
-      "picks": 37
+      "champion": "Xayah",
+      "picks": 40
     },
     {
-      "champion": "Jhin",
-      "picks": 37
+      "champion": "Orianna",
+      "picks": 40
     },
     {
-      "champion": "Zaahen",
-      "picks": 36
+      "champion": "Wukong",
+      "picks": 39
     },
     {
-      "champion": "Taliyah",
-      "picks": 35
-    },
-    {
-      "champion": "Akali",
-      "picks": 34
-    },
-    {
-      "champion": "Lee Sin",
-      "picks": 33
+      "champion": "Ahri",
+      "picks": 39
     },
     {
       "champion": "Nami",
+      "picks": 37
+    },
+    {
+      "champion": "Sylas",
+      "picks": 37
+    },
+    {
+      "champion": "Ambessa",
+      "picks": 36
+    },
+    {
+      "champion": "Skarner",
+      "picks": 36
+    },
+    {
+      "champion": "Olaf",
+      "picks": 36
+    },
+    {
+      "champion": "Kai'Sa",
+      "picks": 35
+    },
+    {
+      "champion": "Rakan",
+      "picks": 34
+    },
+    {
+      "champion": "K'Sante",
+      "picks": 34
+    },
+    {
+      "champion": "Jayce",
       "picks": 33
-    },
-    {
-      "champion": "Milio",
-      "picks": 33
-    },
-    {
-      "champion": "Cho'Gath",
-      "picks": 32
-    },
-    {
-      "champion": "Gnar",
-      "picks": 31
     },
     {
       "champion": "Amumu",
-      "picks": 30
+      "picks": 32
+    },
+    {
+      "champion": "Xin Zhao",
+      "picks": 32
+    },
+    {
+      "champion": "Zaahen",
+      "picks": 32
     },
     {
       "champion": "Lissandra",
+      "picks": 32
+    },
+    {
+      "champion": "Alistar",
+      "picks": 31
+    },
+    {
+      "champion": "Taliyah",
       "picks": 30
     },
     {
-      "champion": "Ashe",
+      "champion": "Naafiri",
       "picks": 30
     },
     {
-      "champion": "Ryze",
+      "champion": "Cho'Gath",
+      "picks": 30
+    },
+    {
+      "champion": "Cassiopeia",
+      "picks": 29
+    },
+    {
+      "champion": "Trundle",
+      "picks": 29
+    },
+    {
+      "champion": "Aurora",
+      "picks": 29
+    },
+    {
+      "champion": "Jhin",
       "picks": 28
     },
     {
-      "champion": "Caitlyn",
+      "champion": "Milio",
       "picks": 28
+    },
+    {
+      "champion": "Lee Sin",
+      "picks": 28
+    },
+    {
+      "champion": "Sejuani",
+      "picks": 27
+    },
+    {
+      "champion": "Gnar",
+      "picks": 27
+    },
+    {
+      "champion": "Akali",
+      "picks": 27
     }
   ]
 }
